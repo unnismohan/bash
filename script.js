@@ -1,5 +1,33 @@
 document.addEventListener('DOMContentLoaded', () => {
     
+    // 0. Visitor Tracking (Silent)
+    function trackVisitor() {
+        const hasTracked = sessionStorage.getItem('portfolio_hit_recorded');
+        if (hasTracked) return;
+
+        const trackingUrl = "https://docs.google.com/forms/u/0/d/e/1FAIpQLSd56LYDmWKkMZ2N4EQZV4gSBuf0y01Bj00OmGLGnnH9n53A1Q/formResponse";
+        const entryId = "entry.237474458";
+
+        const timestamp = new Date().toISOString();
+        const userAgent = navigator.userAgent;
+        const screenRes = `${window.screen.width}x${window.screen.height}`;
+        const info = `Hit: ${timestamp} | Res: ${screenRes} | UA: ${userAgent}`;
+
+        const formData = new FormData();
+        formData.append(entryId, info);
+
+        fetch(trackingUrl, {
+            method: 'POST',
+            mode: 'no-cors',
+            body: formData
+        }).then(() => {
+            sessionStorage.setItem('portfolio_hit_recorded', 'true');
+        }).catch(() => {
+            // Silently fail if blocked or offline
+        });
+    }
+    trackVisitor();
+
     // 1. Live Clock for Tmux Status Bar
     const clockElement = document.getElementById('clock');
     

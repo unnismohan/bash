@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>unni@6d-tech:~$</title>
+    <meta name="description" content="Terminal Portfolio of Unni S Mohan, Technical Project Manager">
+
+    <!-- Google Fonts: JetBrains Mono for classic terminal look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=VT323&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="crt-overlay"></div>
+    <div class="scanlines"></div>
+
+    <div class="terminal-container">
+        <!-- Tmux Style Header/Status bar -->
+        <header class="tmux-status-bar">
+            <div class="tmux-left">
+                <span class="tmux-session">[0]</span>
+                <span class="tmux-window active">0:bash*</span>
+                <span class="tmux-window">1:htop-</span>
+                <span class="tmux-window">2:vim</span>
+                <span class="tmux-window">3:k9s</span>
+            </div>
+            <div class="tmux-right">
+                <span class="tmux-host">unni@6d-tech</span>
+                <span class="tmux-time" id="clock">00:00:00</span>
+            </div>
+        </header>
+
+        <main class="terminal-output" id="terminal-content">
+
+            <!-- Hero / Boot Sequence -->
+            <section class="cmd-block">
+                <div class="prompt">
+                    <span class="user">unni@6d-tech</span><span class="colon">:</span><span class="path">~</span><span
+                        class="char">$</span>
+                    <span class="cmd-typed">whoami</span>
+                </div>
+                <div class="output type-effect-root">
+                    <pre class="ascii-art">
+ _   _             _    ____  __  __       _                 
+| | | |_ __  _ __ (_)  / ___| |  \/  | ___ | |__   __ _ _ __  
+| | | | '_ \| '_ \| |  \___ \ | |\/| |/ _ \| '_ \ / _` | '_ \ 
+| |_| | | | | | | | |   ___) || |  | | (_) | | | | (_| | | | |
+ \___/|_| |_|_| |_|_|  |____/ |_|  |_|\___/|_| |_|\__,_|_| |_|
+                    </pre>
+                    <p><span class="highlight">ROLE:</span> Technical Project Manager @ 6D Technologies</p>
+                    <p><span class="highlight">EXP:</span> 13+ Years in Telecom Digital BSS across 5 continents</p>
+                    <p><span class="highlight">CORE:</span> Kubernetes | Cloud Native | Linux | DevOps</p>
+                </div>
+            </section>
+
+            <!-- Links -->
+            <section class="cmd-block">
+                <div class="prompt">
+                    <span class="user">unni@6d-tech</span><span class="colon">:</span><span class="path">~</span><span
+                        class="char">$</span>
+                    <span class="cmd-typed">ls -la ./links</span>
+                </div>
+                <div class="output">
+                    <ul class="ls-output">
+                        <li><span class="perms">lrwxrwxrwx</span> 1 unni root 38 <span class="date">Mar 12 00:01</span>
+                            <a href="https://linkedin.com/in/unni-s-mohan" target="_blank" class="symlink">linkedin ->
+                                /in/unni-s-mohan</a>
+                        </li>
+                        <li><span class="perms">lrwxrwxrwx</span> 1 unni root 31 <span class="date">Mar 12 00:01</span>
+                            <a href="https://github.com/unnismohan" target="_blank" class="symlink">github ->
+                                github.com/unnismohan</a>
+                        </li>
+                        <li><span class="perms">lrwxrwxrwx</span> 1 unni root 31 <span class="date">Mar 12 00:01</span>
+                            <a href="https://unnismohan.github.io/CV/" target="_blank" class="symlink">cv ->
+                                unnismohan.github.io/CV/</a>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Expertise -->
+            <section class="cmd-block">
+                <div class="prompt">
+                    <span class="user">unni@6d-tech</span><span class="colon">:</span><span class="path">~</span><span
+                        class="char">$</span>
+                    <span class="cmd-typed">cat ~/skills_and_expertise.json</span>
+                </div>
+                <div class="output json-output">
+{
+  <span class="json-key">"Core_Infrastructure_&_Cloud"</span>: [
+    <span class="json-string">"Kubernetes"</span>, <span class="json-string">"Linux / Unix"</span>,
+    <span class="json-string">"Cloud Computing / Apps"</span>, <span class="json-string">"DevOps"</span>
+  ],
+  <span class="json-key">"Telecom_BSS_&_Networks"</span>: [
+    <span class="json-string">"Digital BSS"</span>, <span class="json-string">"PCRF & OCS"</span>,
+    <span class="json-string">"SMSC & MMSC"</span>, <span class="json-string">"SS7, SIP, Diameter"</span>,
+    <span class="json-string">"CRM & Order Management"</span>, <span class="json-string">"4G, GPRS, M2M"</span>
+  ],
+  <span class="json-key">"Scripting_&_Development"</span>: [
+    <span class="json-string">"Python"</span>, <span class="json-string">"Bash / Unix Shell Scripting"</span>,
+    <span class="json-string">"SQL & MySQL"</span>, <span class="json-string">"HTML"</span>
+  ],
+  <span class="json-key">"Management_&_Methodology"</span>: [
+    <span class="json-string">"Technical Project Management"</span>, <span class="json-string">"Agile Methodologies"</span>,
+    <span class="json-string">"Teamwork & Communication"</span>
+  ],
+  <span class="json-key">"Languages_&_Certifications"</span>: [
+    <span class="json-string">"English"</span>, <span class="json-string">"Malayalam"</span>, <span class="json-string">"Hindi"</span>,
+    <span class="json-string">"Certified Kubernetes Administrator (CKA)"</span>
+  ]
+}
+                </div>
+            </section>
+
+            <!-- Career Evolution -->
+            <section class="cmd-block">
+                <div class="prompt">
+                    <span class="user">unni@6d-tech</span><span class="colon">:</span><span class="path">~</span><span
+                        class="char">$</span>
+                    <span class="cmd-typed">tail -f /var/log/career/evolution.log</span>
+                </div>
+                <div class="output log-output">
+                    <div class="log-line"><span class="log-date">[2012-2016]</span> <span class="highlight">Operations &
+                            Implementation Engineer</span> @ 6D Technologies</div>
+                    <div class="log-line info">Started monitoring and deliveries for SMSC, MMSC. Technical Consultant
+                        for Omantel (Oman).</div>
+
+                    <div class="log-line mt-1"><span class="log-date">[2016-2021]</span> <span class="highlight">Senior
+                            Implementation Engineer</span> @ 6D Technologies</div>
+                    <div class="log-line info">Managed full BSS rollouts. Consultant for Telecom Cambodia, APUA
+                        (Antigua), and Nedaa (Dubai).</div>
+
+                    <div class="log-line mt-1"><span class="log-date success">[2021-Present]</span> <span
+                            class="highlight">Technical Project Manager</span> @ 6D Technologies</div>
+                    <div class="log-line info">Driving full BSS programmes. 13+ years transforming Telecom Digital BSS
+                        via Kubernetes & Cloud infrastructures.</div>
+                </div>
+            </section>
+
+            <!-- Education -->
+            <section class="cmd-block">
+                <div class="prompt">
+                    <span class="user">unni@6d-tech</span><span class="colon">:</span><span class="path">~</span><span
+                        class="char">$</span>
+                    <span class="cmd-typed">cat /etc/education.conf</span>
+                </div>
+                <div class="output log-output">
+                    <div class="log-line"><span class="log-date">[2008-2012]</span> <span class="highlight">Bachelor of
+                            Technology (BTech)</span></div>
+                    <div class="log-line info">Electrical, Electronics and Communications Engineering - College of
+                        Engineering Poonjar</div>
+
+                    <div class="log-line mt-1"><span class="log-date">[1994-2008]</span> <span class="highlight">High
+                            School/Secondary Diplomas and Certificates</span></div>
+                    <div class="log-line info">Sree Narayana Central School</div>
+                </div>
+            </section>
+
+            <!-- Projects -->
+            <section class="cmd-block">
+                <div class="prompt">
+                    <span class="user">unni@6d-tech</span><span class="colon">:</span><span class="path">~</span><span
+                        class="char">$</span>
+                    <span class="cmd-typed">./fetch_projects.sh</span>
+                </div>
+                <div class="output table-output">
++-------------------------+--------------------+-----------------------------------------------------+
+| ENGAGEMENT / CLIENT     | ROLE               | STATUS / SCOPE                                      |
++-------------------------+--------------------+-----------------------------------------------------+
+| 6D Technologies         | Tech Project Mgr   | Driving full BSS programme; 13+ years of growth.    |
+| Nedaa (Dubai)           | Tech Consultant    | Implemented Enterprise BSS solutions.               |
+| APUA (Antigua)          | Tech Consultant    | 4G BSS installation & deployment.                   |
+| Telecom Cambodia        | Tech Consultant    | Deployed triple play BSS (FXL/ADSL/FTTH/Cable).     |
+| Omantel (Oman)          | Tech Consultant    | Deployment of SMS Gateway.                          |
++-------------------------+--------------------+-----------------------------------------------------+
+                </div>
+            </section>
+
+            <!-- Kubernetes Info -->
+            <section class="cmd-block">
+                <div class="prompt">
+                    <span class="user">unni@6d-tech</span><span class="colon">:</span><span class="path">~</span><span
+                        class="char">$</span>
+                    <span class="cmd-typed">kubectl get all -n production-bss-env</span>
+                </div>
+                <div class="output table-output">
+<span class="k8s-header">NAME                                            READY   STATUS      RESTARTS   AGE</span>
+pod/portfolio-frontend-7f89c6d4-8p2xl           1/1     <span class="k8s-pod-running">Running</span>     0          45h
+pod/bss-integration-svc-5c68b75f-xt9m           1/1     <span class="k8s-pod-running">Running</span>     0          12d
+pod/telecom-billing-job-245p                    0/1     <span class="k8s-pod-completed">Completed</span>   0          5d
+
+<span class="k8s-header">NAME                                            TYPE        CLUSTER-IP       PORT(S)   AGE</span>
+service/portfolio-frontend                      ClusterIP   10.96.45.18      80/TCP    45h
+service/bss-integration-svc                     ClusterIP   10.104.112.44    80/TCP    12d
+
+<span class="k8s-header">NAME                                            READY   UP-TO-DATE   AVAILABLE   AGE</span>
+deployment.apps/portfolio-frontend              1/1     1            1           45h
+deployment.apps/bss-integration-svc             1/1     1            1           12d
+                </div>
+            </section>
+
+            <!-- Testimonials -->
+            <section class="cmd-block">
+                <div class="prompt">
+                    <span class="user">unni@6d-tech</span><span class="colon">:</span><span class="path">~</span><span
+                        class="char">$</span>
+                    <span class="cmd-typed">grep -r "Unni" /etc/testimonials/</span>
+                </div>
+                <div class="output quote-output">
+                    <div class="grep-match">
+                        <span class="file-path">/etc/testimonials/colleague_1.txt:</span> "Unni is one of those rare
+                        people who are the perfect mix of technical and interpersonal skills. He has deep technical
+                        knowledge and the resourcefulness to solve any challenge..."
+                    </div>
+                    <div class="grep-match mt-1">
+                        <span class="file-path">/etc/testimonials/colleague_2.txt:</span> "His brilliant problem-solving
+                        ability is only matched by his reliability. His dedication to work, attention to detail, and
+                        ability to manage both the team and the project all add to the charm..."
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact/Interactive Prompt -->
+            <section class="cmd-block active-prompt-block">
+                <div class="prompt">
+                    <span class="user">unni@6d-tech</span><span class="colon">:</span><span class="path">~</span><span
+                        class="char">$</span>
+                    <span class="cmd-typed">echo "Reach out to unnismohan@gmail.com | Mobile: +91 9980955844" | mail -s
+                        "Let's Talk"</span>
+                </div>
+                <div class="output">
+                    <p>Message queued for <a href="mailto:unnismohan@gmail.com"
+                            class="highlight-link">unnismohan@gmail.com</a>. Phone: <span
+                            class="highlight">9980955844</span></p>
+                </div>
+            </section>
+
+            <!-- Live Cursor / Interactive Shell -->
+            <section class="cmd-block live-input" id="interactive-shell" style="display: none;">
+                <div class="prompt prompt-interactive">
+                    <span class="user">unni@6d-tech</span><span class="colon">:</span><span class="path">~</span><span
+                        class="char">$&nbsp;</span>
+                    <input type="text" id="terminal-input" autocomplete="off" spellcheck="false" autofocus>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Quick instructions for the user -->
+    <div class="help-text">Scroll to read logs. Press <kbd>Ctrl</kbd>+<kbd>C</kbd> to exit.</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
